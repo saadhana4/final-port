@@ -24,6 +24,8 @@ Edit `index.html`:
 
 The page honors `prefers-reduced-motion` and uses an observer to reveal sections as they enter the viewport.
 
+The GitHub contribution calendar fetches the public profile for `saadhana4` when the page loads. It uses the community-run GitHub Contributions API, which scrapes public profile data and caches results for about one hour. The calendar shows GitHub contributions (which can include commits, issues, pull requests, and reviews), not a commits-only total. If the provider is unavailable, the graph shows a status message instead of fabricated data.
+
 ## Deploy
 
 This is a static site. Upload `index.html` to any static hosting provider, or connect this folder to a static-site service such as GitHub Pages, Netlify, or Cloudflare Pages. No build command is required; use the site root as the publish directory.
